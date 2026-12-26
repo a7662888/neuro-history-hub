@@ -6,17 +6,32 @@
       "week": "2027-W01",
       "date": "2027-01-04",
       "type": "longform",
-      "duration": "8:02",
+      "duration": "8:01",
       "privacy": "unlisted",
       "privacy_label": "不公開搶先預覽",
       "theme": "大腦導航 × 早期失智",
       "title": "大腦內建 GPS：從倫敦計程車司機到諾貝爾網格細胞——為什麼失智症最早出現「迷路」？",
       "summary": "結合 1 月 4 日兩位傳奇女性科學家 Eleanor Maguire 與 2014 諾貝爾醫學獎得主 May-Britt Moser，透過真人主播、動態倫敦實景路網、3D 擬真海馬迴與六角形網格細胞動畫，深度拆解為何早期失智常先「迷路」而非忘記童年。",
-      "youtube_id": "z3jbQ-sAgQw",
-      "youtube_url": "https://youtu.be/z3jbQ-sAgQw",
+      "youtube_id": "rDkq02EjPZ4",
+      "youtube_url": "https://youtu.be/rDkq02EjPZ4",
       "thumbnail": "./assets/thumb_2027-W01_longform.jpg",
-      "pmids": ["10716738", "17024677", "16675704", "18480753", "36513524", "28858613"],
-      "tags": ["海馬迴", "網格細胞", "失智症", "阿茲海默症", "倫敦計程車司機", "迷路", "神經可塑性"]
+      "pmids": [
+        "10716738",
+        "17024677",
+        "16675704",
+        "18480753",
+        "36513524",
+        "28858613"
+      ],
+      "tags": [
+        "海馬迴",
+        "網格細胞",
+        "失智症",
+        "阿茲海默症",
+        "倫敦計程車司機",
+        "迷路",
+        "神經可塑性"
+      ]
     },
     {
       "id": "2027-W01-short",
@@ -29,11 +44,19 @@
       "theme": "60秒精華 × 3D動畫",
       "title": "倫敦計程車司機的大腦真的會長大？！1月4日神經醫學史上的今天",
       "summary": "60 秒直式精華短片：Eleanor Maguire 逝世兩週年紀念，重現動態倫敦街道對照、3D 擬真後海馬迴與六角形網格細胞動畫，帶你看懂主動空間學習如何重塑成年人大腦。",
-      "youtube_id": "RnxhjUIgx2U",
-      "youtube_url": "https://youtu.be/RnxhjUIgx2U",
+      "youtube_id": "OESocFSeulY",
+      "youtube_url": "https://youtu.be/OESocFSeulY",
       "thumbnail": "./assets/thumb_2027-W01_short.jpg",
-      "pmids": ["10716738", "17024677"],
-      "tags": ["海馬迴", "倫敦計程車司機", "神經可塑性", "Shorts"]
+      "pmids": [
+        "10716738",
+        "17024677"
+      ],
+      "tags": [
+        "海馬迴",
+        "倫敦計程車司機",
+        "神經可塑性",
+        "Shorts"
+      ]
     }
   ],
   "sites": [
