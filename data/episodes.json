@@ -1,0 +1,69 @@
+{
+  "updated_at": "2026-12-26",
+  "episodes": [
+    {
+      "id": "2027-W01-longform",
+      "week": "2027-W01",
+      "date": "2027-01-04",
+      "type": "longform",
+      "duration": "8:02",
+      "privacy": "unlisted",
+      "privacy_label": "不公開搶先預覽",
+      "theme": "大腦導航 × 早期失智",
+      "title": "大腦內建 GPS：從倫敦計程車司機到諾貝爾網格細胞——為什麼失智症最早出現「迷路」？",
+      "summary": "結合 1 月 4 日兩位傳奇女性科學家 Eleanor Maguire 與 2014 諾貝爾醫學獎得主 May-Britt Moser，透過真人主播、動態倫敦實景路網、3D 擬真海馬迴與六角形網格細胞動畫，深度拆解為何早期失智常先「迷路」而非忘記童年。",
+      "youtube_id": "z3jbQ-sAgQw",
+      "youtube_url": "https://youtu.be/z3jbQ-sAgQw",
+      "thumbnail": "./assets/thumb_2027-W01_longform.jpg",
+      "pmids": ["10716738", "17024677", "16675704", "18480753", "36513524", "28858613"],
+      "tags": ["海馬迴", "網格細胞", "失智症", "阿茲海默症", "倫敦計程車司機", "迷路", "神經可塑性"]
+    },
+    {
+      "id": "2027-W01-short",
+      "week": "2027-W01",
+      "date": "2027-01-04",
+      "type": "short",
+      "duration": "1:04",
+      "privacy": "unlisted",
+      "privacy_label": "不公開搶先預覽",
+      "theme": "60秒精華 × 3D動畫",
+      "title": "倫敦計程車司機的大腦真的會長大？！1月4日神經醫學史上的今天",
+      "summary": "60 秒直式精華短片：Eleanor Maguire 逝世兩週年紀念，重現動態倫敦街道對照、3D 擬真後海馬迴與六角形網格細胞動畫，帶你看懂主動空間學習如何重塑成年人大腦。",
+      "youtube_id": "RnxhjUIgx2U",
+      "youtube_url": "https://youtu.be/RnxhjUIgx2U",
+      "thumbnail": "./assets/thumb_2027-W01_short.jpg",
+      "pmids": ["10716738", "17024677"],
+      "tags": ["海馬迴", "倫敦計程車司機", "神經可塑性", "Shorts"]
+    }
+  ],
+  "sites": [
+    {
+      "tag": "家屬必看",
+      "name": "認識失智症——家屬照顧者講座",
+      "url": "https://a7662888.github.io/family-dementia-2026/",
+      "desc": "六大照護情境影片與家屬互動衛教課程，陪伴照顧者從容應對日常挑戰。",
+      "qr_image": "./assets/qr_family_dementia.png"
+    },
+    {
+      "tag": "3D 居家",
+      "name": "《安居漫遊》3D 實景網站",
+      "url": "https://a7662888.github.io/dementia-friendly-vr-home/",
+      "desc": "身歷其境探索失智友善居家安全空間設計，一眼識別五大居家隱形地雷。",
+      "qr_image": "./assets/qr_vr_home.png"
+    },
+    {
+      "tag": "自評決策",
+      "name": "記憶與腦健康決策工具",
+      "url": "https://a7662888.github.io/dementia-assessment/decision-claude/",
+      "desc": "協助民眾與家屬在就醫前結構化檢視記憶與認知變化，做出更安心的決策。",
+      "qr_image": "./assets/qr_decision.png"
+    },
+    {
+      "tag": "學術深讀",
+      "name": "神經科學論文閱讀",
+      "url": "https://a7662888.github.io/paper-reading/",
+      "desc": "精讀國際頂尖神經醫學期刊原始論文與互動式 3D 致病機轉圖解。",
+      "qr_image": "./assets/qr_paper_reading.png"
+    }
+  ]
+}
