@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-30",
   "episodes": [
+    {
+      "id": "2026-12-30-cjd-short",
+      "week": "2026-W53",
+      "date": "2026-12-30",
+      "type": "short",
+      "duration": "0:58",
+      "privacy": "public",
+      "privacy_label": "12/30 18:00 公開",
+      "theme": "迷思破解 × 普利昂蛋白",
+      "title": "吃牛肉會得庫賈氏病？其實 85% 跟狂牛症無關！1 分鐘看懂普利昂蛋白｜神經醫學史上的今天 12/30",
+      "summary": "1964 年 12 月 30 日庫賈氏病（CJD）命名先驅 Hans Gerhard Creutzfeldt 逝世紀念短片：以動態神經病理圖解破解「狂牛症 ≠ 全部庫賈氏病」迷思，看懂普利昂蛋白骨牌同化機制、85% 散發型真相與日常接觸不傳染衛教。",
+      "youtube_id": "TU4DuMseagc",
+      "youtube_url": "https://www.youtube.com/shorts/TU4DuMseagc",
+      "thumbnail": "./assets/thumb_2026-12-30_cjd_short.jpg",
+      "pmids": [
+        "6801762",
+        "8598754"
+      ],
+      "tags": [
+        "庫賈氏病",
+        "狂牛症",
+        "普利昂蛋白",
+        "CJD",
+        "失智症",
+        "神經內科",
+        "Shorts"
+      ]
+    },
     {
       "id": "2027-W01-longform",
       "week": "2027-W01",
